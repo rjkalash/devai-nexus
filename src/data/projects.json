@@ -1,0 +1,130 @@
+[
+    {
+        "id": "1",
+        "title": "BioSecure Auth",
+        "tagline": "Next-Gen Biometric Authentication System",
+        "description": "A high-security authentication platform integrating facial recognition with liveness detection. Solved the challenge of spoofing attacks using a custom ML pipeline and achieved 99.5% accuracy.",
+        "techStack": {
+            "frontend": "React",
+            "backend": "Python (FastAPI)",
+            "database": "PostgreSQL",
+            "ai": "OpenCV, TensorFlow, YOLO"
+        },
+        "category": "AI Automation",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-biometric.jpg"
+    },
+    {
+        "id": "2",
+        "title": "Multimodal RAG Analyst",
+        "tagline": "AI Financial & Document Analyst",
+        "description": "An advanced RAG system capable of analyzing both text and charts within PDFs. Uses a multimodal LLM to interpret complex financial data and generate executive summaries.",
+        "techStack": {
+            "frontend": "Streamlit",
+            "backend": "LangChain",
+            "database": "ChromaDB",
+            "ai": "GPT-4 Vision, LlamaIndex"
+        },
+        "category": "Generative AI Integration",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-vision.jpg"
+    },
+    {
+        "id": "3",
+        "title": "Luxe Tic-Tac-Toe",
+        "tagline": "Premium Mobile Gaming Experience",
+        "description": "A visually stunning mobile game featuring glassmorphism UI, haptic feedback, and an unbeatable Minimax-based AI opponent. Optimized for 60fps performance on React Native.",
+        "techStack": {
+            "frontend": "React Native",
+            "backend": "TypeScript",
+            "database": "AsyncStorage",
+            "ai": "Minimax Algorithm"
+        },
+        "category": "Full-Stack Web App",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-game.jpg"
+    },
+    {
+        "id": "4",
+        "title": "MERN E-Commerce",
+        "tagline": "Scalable Modern Marketplace",
+        "description": "A fully responsive e-commerce platform with real-time inventory management, Stripe payment integration, and an admin dashboard for analytics.",
+        "techStack": {
+            "frontend": "React, Redux",
+            "backend": "Node.js, Express",
+            "database": "MongoDB",
+            "ai": "Recommender System"
+        },
+        "category": "Full-Stack Web App",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-ecom.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Enterprise RAG Base",
+        "tagline": "Document Insight Engine",
+        "description": "Built a scalable Retrieval-Augmented Generation system for enterprise documentation. Overcame context window limits by implementing a hybrid search (dense + sparse) mechanism.",
+        "techStack": {
+            "frontend": "Next.js",
+            "backend": "LangChain",
+            "database": "Qdrant",
+            "ai": "Ragas Evaluation"
+        },
+        "category": "Generative AI Integration",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-rag.jpg"
+    },
+    {
+        "id": "6",
+        "title": "EduQuiz Platform",
+        "tagline": "Adaptive Learning System",
+        "description": "An interactive quiz platform that adapts difficulty based on user performance. Features real-time leaderboards and detailed analytics for students.",
+        "techStack": {
+            "frontend": "Next.js",
+            "backend": "NestJS",
+            "database": "PostgreSQL",
+            "ai": "Adaptive Learning Algo"
+        },
+        "category": "Full-Stack Web App",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-quiz.jpg"
+    },
+    {
+        "id": "7",
+        "title": "School Management",
+        "tagline": "Comprehensive ERP Solution",
+        "description": "A digitized school management system handling student records, attendance, and grading. Reduced administrative workload by 40% through automation.",
+        "techStack": {
+            "frontend": "React",
+            "backend": "Node.js",
+            "database": "MySQL",
+            "ai": "Attendance Prediction"
+        },
+        "category": "Full-Stack Web App",
+        "liveLink": "#",
+        "repoLink": "#",
+        "image": "/images/project-school.jpg"
+    },
+    {
+        "id": "8",
+        "title": "DevAI Nexus",
+        "tagline": "Dynamic Freelancer Portfolio",
+        "description": "This very computer! A premium portfolio platform showcasing Full-stack and GenAI capabilities. Features interactive UI and dynamic filtering.",
+        "techStack": {
+            "frontend": "Next.js 14",
+            "backend": "Node.js",
+            "database": "JSON Storage",
+            "ai": "Vercel AI SDK"
+        },
+        "category": "Full-Stack Web App",
+        "liveLink": "https://devai-nexus.vercel.app",
+        "repoLink": "#",
+        "image": "/images/project-portfolio.jpg"
+    }
+]
